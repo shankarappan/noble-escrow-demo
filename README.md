@@ -29,3 +29,6 @@ Run matcher checks: node --test tests/faq.test.mjs
 
 ## Scroll experience
 Calm pinned hero with gentle coastal zoom, eased wheel scrolling via [Lenis](https://github.com/darkroomengineering/lenis), and restrained vertical section reveals. Escrow artwork remains stationary while stage descriptions advance. Touch scrolling stays native. Animations are enabled by default; reduced-motion preferences and short viewports show all stages in a static reading layout. Modal and FAQ scrolling are isolated. No paid services.
+
+## Client review revision
+The 5 November demo adds service clarity, interactive transaction examples, visible FAQs, quote guidance and a richer local-only enquiry preview. The existing four services are retained per owner instruction. See CONTENT-READINESS.md for outstanding team, business, compliance and production integration inputs.

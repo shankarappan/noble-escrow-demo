@@ -22,3 +22,7 @@ Approved current calm hero and smooth scrolling. FAQ launcher preference: compac
 Remove the manual pause/resume scroll control. Scroll animations enabled by default; retain system reduced-motion and short-screen fallback.
 
 Scroll performance: drive Lenis and visual transforms from one RAF; cache untransformed layout measurements, update React only on stage changes, avoid scaling text, and keep mobile layout mode stable during browser toolbar height changes.
+
+5 November review: preserve approved warm white/charcoal/gold visual identity and calm scrolling. Improve service clarity, interactive business/personal examples, visible FAQs, quote guidance, header phone, and expanded demo enquiry. Additional services, genuine team photo, legal entity/address, compliance/policies and production enquiry delivery await confirmation; do not fabricate or silently launch production.
+
+User confirmed 5 November: neither high-value private trades nor software escrow is active; retain existing four services. Personal-purchase example is illustrative education, not a new service offer.
