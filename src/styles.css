@@ -50,3 +50,44 @@ html.lenis{scroll-behavior:auto!important}
 @media(max-width:760px){.header-inner{gap:8px}.header-inner .brand{font-size:14px;gap:6px;letter-spacing:.3px}.header-inner .brand-mark{width:43px;height:32px}.header-inner .brand-mark img{height:32px}.header-phone{font-size:11px;margin-left:auto}.menu-toggle{width:36px;min-width:36px}.hero-copy{padding-top:38px}.scroll-flow-enabled .hero h1,.hero h1{font-size:41px;letter-spacing:-1.8px}.hero-description{font-size:16px;max-width:335px}.hero-actions .button{min-width:0;padding:17px 20px}.example-section,.why-section,.questions-section,.contact-section{grid-template-columns:1fr;padding-top:48px;padding-bottom:48px;gap:24px}.example-section h2,.why-section h2,.questions-section h2,.contact-section h2{font-size:34px;letter-spacing:-1.5px}.section-intro>p:not(.eyebrow),.contact-section>div>p:not(.eyebrow){font-size:17px}.example-panel{padding:22px}.example-panel h3{font-size:21px}.example-switch{gap:8px}.example-switch button{font-size:12px;padding:11px 13px}.example-steps p{font-size:15px}.service{min-height:150px}.questions-section .faq-list summary{font-size:16px}.contact-next>a{font-size:26px}}
 @media(max-width:760px){.scroll-flow-enabled .hero h1,.hero h1{font-size:37px}.menu-toggle{width:44px;min-width:44px}}
 @media(max-width:360px){.header-inner .brand{font-size:12px}.header-phone{font-size:10px}}
+
+/* Client V1 content and imagery. */
+.brand{font-weight:800}
+.header-inner .brand{font-size:clamp(20px,1.75vw,26px)}
+.header-phone{font-size:15px;font-weight:800;font-variant-numeric:tabular-nums}
+.hero-photo{object-position:center bottom}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(253,247,234,.89),rgba(253,247,234,.60) 47%,transparent 73%)}
+.hero .image-caption{z-index:2;color:#fff;background:rgba(36,37,34,.85);padding:4px 8px}
+.hero-description{max-width:640px}
+.team-section{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(36px,7vw,110px);align-items:center;padding-top:clamp(60px,8vw,116px);padding-bottom:clamp(48px,7vw,86px)}
+.team-section h2{font-size:clamp(36px,4.2vw,58px);line-height:1.08;letter-spacing:-.055em;margin:0 0 20px}
+.team-section p:not(.eyebrow){color:#50524b;line-height:1.65;max-width:40ch;margin:0 0 25px}
+.team-section figure{margin:0}
+.team-section img{width:100%;height:auto;display:block;border-radius:4px}
+.team-section figcaption{font-size:12px;color:#55574e;margin-top:9px}
+.footer-links{flex-wrap:wrap;column-gap:18px;row-gap:0}
+.footer-phone{font-weight:800}
+.footer-phone small{display:block;font-size:12px;font-weight:650;font-variant-numeric:tabular-nums}
+.contact-next a{display:flex;flex-wrap:wrap;overflow-wrap:anywhere}
+.dialog-content .small a{text-decoration:underline}
+@media(max-width:760px){
+ .header-inner .brand{font-size:16px}
+ .header-phone{font-size:12px}
+ .hero-photo{object-position:54% bottom}
+ .hero::after{background:linear-gradient(180deg,rgba(253,247,234,.88),rgba(253,247,234,.69) 52%,transparent 78%)}
+ .hero-copy{padding-top:36px}
+ .team-section{grid-template-columns:1fr}
+ footer .footer-links{padding:0;border:0}
+}
+@media(max-width:360px){.header-inner .brand{font-size:14px}.header-phone{font-size:11px}}
+@media(min-width:761px){
+ .hero::after{background:linear-gradient(90deg,#f2e5d0 0%,rgba(248,237,217,.97) 24%,rgba(248,237,217,.85) 43%,rgba(248,237,217,.22) 65%,transparent 78%)}
+ .hero-copy{max-width:1440px;text-align:left;padding:clamp(42px,10svh,110px) clamp(32px,6vw,92px) 0}
+ .hero h1{max-width:12ch;font-size:clamp(56px,6vw,90px)}
+ .scroll-flow-enabled .hero h1{font-size:clamp(56px,6vw,90px)}
+ .hero-description{max-width:43ch;margin:0 0 28px;font-size:clamp(18px,1.6vw,24px)}
+ .hero-actions{justify-content:flex-start;gap:24px;flex-wrap:wrap}
+}
+@media(min-width:761px) and (min-aspect-ratio:8/7){
+ .hero-photo,.scroll-flow-enabled .hero-photo{width:77%;left:auto;right:0}
+}

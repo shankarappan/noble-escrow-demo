@@ -9,7 +9,7 @@ When implementing from a selected generated mock, treat that image as the source
 Build app UI in `src/`. Keep `.openai/hosting.json`, `worker/index.js`, `scripts/prepare-sites-build.mjs`, and `tests/sites-worker.test.mjs` intact so the same local prototype can be handed to Sites. Before a Sites handoff, run `npm run build` and `npm run test:sites`; the build must leave `dist/client/index.html`, `dist/server/index.js`, and `dist/.openai/hosting.json`.
 
 ## Approved visual direction
-Use the approved noble-escrow-homepage-mercury-inspired-v3.png in ../noble-escrow-audit/mockups as visual truth. Warm white, charcoal, champagne gold; no navy or blue. Cinematic coastal hero, refined Manrope typography, original escrow journey illustration, dark landscape solutions and light coastal trust CTA. Prior travertine direction superseded. This is a responsive website, not a native mobile app. Enquiries are presentation-only: no transmission, persistence or real escrow transaction.
+Use the approved noble-escrow-homepage-mercury-inspired-v3.png in ../noble-escrow-audit/mockups as visual truth. Warm white, charcoal, champagne gold; no navy or blue. Corporate meeting hero, refined Manrope typography, original escrow journey illustration, dark landscape solutions and light coastal trust CTA. Prior travertine direction superseded. This is a responsive website, not a native mobile app. Enquiries are presentation-only: no transmission, persistence or real escrow transaction.
 
 FAQ assistant preference: free, client-side curated FAQ matching. No paid AI API. Keep responses grounded in the editable FAQ source; unsupported questions must offer team contact rather than fabricate answers. Do not persist or transmit conversations.
 
@@ -25,4 +25,4 @@ Scroll performance: drive Lenis and visual transforms from one RAF; cache untran
 
 5 November review: preserve approved warm white/charcoal/gold visual identity and calm scrolling. Improve service clarity, interactive business/personal examples, visible FAQs, quote guidance, header phone, and expanded demo enquiry. Additional services, genuine team photo, legal entity/address, compliance/policies and production enquiry delivery await confirmation; do not fabricate or silently launch production.
 
-User confirmed 5 November: neither high-value private trades nor software escrow is active; retain existing four services. Personal-purchase example is illustrative education, not a new service offer.
+Client V1, 7 December 2026, supersedes the four-service preview with six services including Software Escrow and High Capital Value Trades. Use illustrative corporate and team imagery until approved team photographs are supplied. The three client policies are linked separately. Enquiries remain browser-only until production delivery is configured.
